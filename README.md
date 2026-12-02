@@ -3,7 +3,7 @@
 
 Continuación de **ST1** (variables y escalas) y **ST2-A** (nominal/ordinal). El objetivo es interpretar centro, posición, dispersión, forma y valores extremos en escalas de intervalo y razón, antes del análisis bivariante y del laboratorio EDA multivariante.
 
-## Ruta de mañana (miércoles 2 de diciembre de 2026)
+## Ruta de mañana (jueves 3 de diciembre de 2026)
 | Actividad | Duración | Archivo | Modalidad |
 |---|---:|---|---|
 | Presentación ST2-B | 90 min | Presentación del docente | Aula |
